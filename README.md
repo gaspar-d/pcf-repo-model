@@ -22,7 +22,7 @@ solutions/ContosoPcfSample/      o pacote importado no Dataverse
 
 ## Uso
 
-Pré-requisitos: Node.js 20+ e .NET SDK 8. A Power Platform CLI (`pac`) não é necessária.
+Pré-requisitos: Node.js 24 (LTS) e .NET SDK 8. Use a mesma versão do Node no pipeline: versões diferentes do npm rejeitam o `package-lock.json`. A Power Platform CLI (`pac`) não é necessária.
 
 ```bash
 cd controls/TextInput
