@@ -1,0 +1,9 @@
+/node_modules
+**/generated
+/out
+/bin
+/obj
+*.user
+
+# Settings file pcf-scripts writes under a literal "~" folder
+~/

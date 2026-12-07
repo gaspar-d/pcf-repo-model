@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <!-- version: bump at least the PATCH number (1.0.0 -> 1.0.1) on every release, or Dataverse keeps the old control. -->
+  <control namespace="Contoso.Controls"
+           constructor="TextInput"
+           version="1.0.0"
+           display-name-key="Text input"
+           description-key="Sample text input. Replace with your control."
+           control-type="standard">
+
+    <!-- Keep disabled: enabling it makes the control premium (users need a premium Power Apps license). -->
+    <external-service-usage enabled="false">
+    </external-service-usage>
+
+    <property name="value"
+              display-name-key="Value"
+              description-key="The text column bound to the control"
+              of-type="SingleLine.Text"
+              usage="bound"
+              required="true" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/TextInput.css" order="1" />
+    </resources>
+  </control>
+</manifest>

@@ -1,0 +1,9 @@
+.textinput-container {
+    width: 100%;
+}
+
+.textinput-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 4px 8px;
+}
